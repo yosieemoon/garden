@@ -8,7 +8,7 @@
 local CONFIG = {
     -- Setting Integrasi Webhook & Bot
     WEBHOOK_ADMIN  = "https://discordapp.com/api/webhooks/1516190451546460251/UqponCnR-7drJi9Gjibr_5ZAxx4j52NxS7M0uq3HP5lFqAuDeynjztOsAqm_X8n5lqFu",
-    STOCK_URL      = "https://script.google.com/macros/s/AKfycbzcub41hUz-GMIHEw0Kr2zb6bxb-A-DDqIXQLf1OxSkEy99UhUtw4y1DFHMfjSg7PH3Vw/exec",
+    STOCK_URL      = "https://script.google.com/macros/s/AKfycbzWn2aDpueYx3BcnkcLxQToC5RmIm9Og72_L29-3dqW4-OzI5FK4pxczINPi0Hk2qG_/exec",
     STOCK_SECRET   = "xx",
     STOCK_INTERVAL = 20,
     MAX_SLOT       = 20, -- Batas pengiriman maksimal 20 item per sekali kirim
